@@ -1,0 +1,335 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+}
+
+/* HEADER SECTION */
+header {
+    background-color: #31006e;
+    padding-top: 35px;
+    padding-bottom: 35px;
+}
+.container {
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+/* NAVIGATION SECTION  */
+nav {
+    float: right;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 30px;
+}
+
+/* SECTION */
+
+#intro {
+    background-color: #31006e;
+    padding-top: 72px;
+    padding-bottom: 90px;
+    background-image: url(banner-pattern.png);
+    background-repeat: no-repeat;
+    background-position: right center;
+
+}
+
+h1 {
+    color: white;
+}
+
+#intro-box {
+    background-color: white;
+    width: 50%;
+    margin-top: 50px;
+    padding: 45px 30px;
+}
+
+#intro-box h2 {
+
+    color: #31006e;
+    margin-top: 14px;
+    margin-bottom: 8px;
+}
+
+#intro-box small {
+    color: #7F7F7F;
+}
+
+#intro-box p {
+    color: #EC0086;
+}
+
+#intro2 {
+    padding-top: 121px;
+    padding-bottom: 151px;
+    background-color: white;
+    background-image: url(building.png);
+    background-repeat: no-repeat;
+    background-position: calc(100% - 74px) center;
+    background-size: 550px 478px;
+}
+
+#intro2 h2 {
+    color: #2E3192;
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+#intro2 p {
+    margin-bottom: 20px;
+
+}
+
+span a {
+    text-decoration: none;
+    color: #2E3192;
+}
+
+#intro3 img {
+    width: 100%;
+    height: 490px;
+    object-fit: cover;
+}
+
+#intro3 {
+    background-image: url(parallax-home.jpg);
+    background-position: center;
+    background-attachment:fixed;
+    height: 400px;
+}
+
+
+.careers {
+    /* margin: 80px auto; */
+    margin-top: 80px;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.careers h2 {
+    font-size: 40px;
+    color: #2E3192;
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+.subtitle {
+    color: #333333;
+    margin-bottom: 50px;
+}
+
+.job-list {
+    /* width: 1056px;
+    height: 405px; */
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    /* border-bottom: 1px solid #ddd; */
+    padding: 20px 10px;
+}
+
+.job-list a {
+    padding: 20px 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 22px;
+    color: #ff008c;
+    font-weight: 400;
+    text-decoration: none;
+    display: block;
+}
+
+/* .job {
+    padding: 20px 10px;
+    border-bottom: 1px solid #ddd;
+    font-size: 22px;
+
+} */
+
+.job-list .arrow {
+    float: right;
+}
+
+/* 
+.job a {
+    text-decoration: none;
+    color: #ff008c;
+    font-weight: 400;
+} */
+
+.arrow {
+    font-size: 28px;
+    font-weight: bold;
+    color: #2E3192;
+}
+
+#search {
+    /* padding-top: 38px; */
+    padding-bottom: 160px;
+    background-color: white;
+    background-image: url(join.png);
+    background-repeat: no-repeat;
+    background-position: bottom;
+
+}
+
+#search #search1 {
+    width: 800px;
+    height: 200px;
+    margin-right: auto;
+    margin-left: auto;
+    text-align: center;
+}
+
+#search1 h2 {
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+#search1 p {
+    font-size: 14px;
+    color: #333333;
+}
+
+.btn {
+    padding: 10px 15px;
+    margin: 10px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #2E3192;
+}
+
+#search #btn {
+    margin-top: 67px;
+    margin-left: 40%;
+}
+
+#corporate {
+    padding-bottom: 247px;
+    padding-top: 121px;
+    padding-right: 103px;
+    background-color: white;
+    background-image: url(csr-graphics.png), url(csr-section-bg.jpg);
+    background-size: 426px 400px, 100% 568px;
+    background-repeat: no-repeat, no-repeat;
+    background-position: calc(100% - 100px) center, center bottom;
+}
+
+#corporate h2 {
+    font-size: 24px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+#corporate p {
+    font-size: 16px;
+    color: white;
+    margin-bottom: 41px;
+}
+
+.btn1 {
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+.btn1 a {
+    text-decoration: none;
+    color: #333333;
+
+}
+
+footer {
+    padding-top: 40px;
+    padding-bottom: 53px;
+    background-color: white;
+}
+
+footer h2 {
+    color: #2E3192;
+    margin-bottom: 24px;
+    font-weight: 400;
+    font-size: 22px;
+}
+
+footer #contac {
+    color: #2E3192;
+    margin-bottom: 24px;
+    float: right;
+}
+
+footer #contac {
+    margin-top: 20px;
+    float: right;
+}
+
+footer li {
+    list-style: none;
+    color: #666666;
+    line-height: 40px;
+    font-size: 14px;
+}
+
+footer a {
+    text-decoration: none;
+}
+
+.foot {
+    display: inline-block;
+    padding-right: 80px;
+
+}
+
+.ul1 {
+    padding-right: 150px;
+}
+
+.flex {
+    display: flex;
+}
+
+.jc {
+    justify-content: space-between;
+}
+
+/* .foot1{
+    display: inline-block;
+ } */
+.last {
+    display: inline-block;
+    margin-top: 110px;
+    font-size: 14px;
+    color: #666666;
+}
+
+.logo {
+    float: right;
+}
+
+
+/* Tablets */
+@media (max-width: 1024px) {
+  header {
+    padding: 50px 50px;
+    background-color: lightblue;
+  }
+  
+}
+
